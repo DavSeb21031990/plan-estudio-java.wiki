@@ -4,18 +4,20 @@
 
 ## 📘 [Guías](Guias)
 
-### 🌱 [Java](Python)
+### 🌱 [Java](Java)
 
-- 🔤 [Variables](Python---Variables)  
+#### 🧩 Features
+- [Record Class](Record-Class)
+- [Text Blocks](Text-Blocks)
+- [Pattern Matching](Pattern-Matching)
+- [Switch Expressions](Switch-Expressions)
 
-#### 🧠 [Funciones](Python---Funciones)
-- 🔙 [Valores de retorno](Python---Valores-de-retorno)  
-
-#### 📚 Colecciones
-- 📝 [Listas](Python---Listas)  
-
-#### 🧩 Avanzado
-- 🧪 [Testing con Pytest](Python---Testing---Pytest)  
+#### 🧱 Principios SOLID
+- [Single Responsability](Single-Responsability-‐-(SRP))
+- [Open - Closed](Open-Closed-‐-(OCP))
+- [Liskov Substitution](Liskov-Substitution-‐-(LSP))
+- [Interface Segregation](Interface-Segregation-‐-(ISP))
+- [Dependency Inversion](Dependency-Inversion-‐-(DIP))
 
 ## 🧪 [Ejercicios](Ejercicios)
 
