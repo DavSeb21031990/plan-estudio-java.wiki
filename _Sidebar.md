@@ -19,6 +19,12 @@
 - [Interface Segregation](Interface-Segregation-‐-(ISP))
 - [Dependency Inversion](Dependency-Inversion-‐-(DIP))
 
+#### 🚨 Error Handling
+- 🛠️ [Error handling philosophy](Error-Handling-Philosophy)
+- 🧹 [Code Formatting Consistency](Code-Formatting-Consistency)
+
+#### 🧪 Testing
+
 ## 🧪 [Ejercicios](Ejercicios)
 
 - 💡 [[Ejercicios básicos]]  
